@@ -1,0 +1,55 @@
+@charset "UTF-8";
+/* CSS Document */
+* {
+  box-sizing: border-box;
+}
+	
+	
+	
+
+@media only screen and (max-width : 841px ){
+  /* For tablets: */
+}
+	
+	@media only screen and (max-width:500px) {
+  /* For mobile phones: */
+}
+		
+		#header {
+    background-color: #fcc860;
+    padding: 15px;
+    height: 200px;
+    width: 100%;
+}
+
+
+	
+
+
+		
+#logo {
+    margin: 15px;
+    float: left;
+    height: 150px;
+    width: 150px;
+}
+
+.btn-group {
+  display: flex;
+  flex-wrap: wrap;
+}
+
+.button {
+  background-color: #04AA6D;
+  border: none;
+  color: white;
+  padding: 15px 32px;
+  text-align: center;
+  text-decoration: none;
+  font-size: 16px;
+  cursor: pointer;
+}
+
+.btn-group .button:hover {
+  background-color: dodgerblue;
+}
